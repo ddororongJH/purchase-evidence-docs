@@ -35,6 +35,13 @@
     figure { margin: 16px 0 4px; }
     figure img { display: block; width: 100%; height: auto; border: 1px solid #ddd4c9; border-radius: 8px; }
     video { display: block; width: 100%; height: auto; border: 1px solid #ddd4c9; border-radius: 8px; background: #14263a; }
+    .table-wrap { overflow-x: auto; }
+    table.steps { width: 100%; min-width: 560px; border-collapse: collapse; }
+    .steps th, .steps td { padding: 10px; border-top: 1px solid #ddd4c9; text-align: left; vertical-align: top; }
+    .steps th { background: #f8faf9; font-size: .9rem; }
+    .steps td:first-child { width: 3em; font-weight: 700; color: #176749; }
+    .steps td:last-child { width: 45%; }
+    .steps img { display: block; max-width: 100%; height: auto; border: 1px solid #ddd4c9; border-radius: 6px; }
     figcaption { margin-top: 6px; color: #5b6670; font-size: .9rem; }
     .order { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
     .order span { padding: 4px 10px; border: 1px solid #c9cede; border-radius: 6px; background: #f8faf9; font-weight: 700; }
@@ -95,6 +102,22 @@
     <p>G마켓·11번가는 도우미의 "이전 주문 다시 받기"에 주문번호를 넣어 지난 주문의 증빙을 다시 저장할 수 있습니다. 옥션은 최신 주문 저장만 지원합니다.</p>
   </section>
 
+  <section aria-labelledby="edge">
+    <h2 id="edge">Microsoft Edge에서 설치하기</h2>
+    <p>Edge에서도 Chrome 웹 스토어에서 바로 설치할 수 있습니다.</p>
+    <div class="table-wrap">
+      <table class="steps">
+        <thead><tr><th scope="col">단계</th><th scope="col">할 일</th><th scope="col">화면</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Edge에서 <a href="https://chromewebstore.google.com/detail/lnbjlfnadilakabhnepdjdpeihfnpoag">스토어 페이지</a>를 열고 상단 안내의 [확장 가져오기]를 누릅니다.</td><td><img src="edge-1-banner.png" alt="증빙한방은 Microsoft Edge에서 작동합니다 안내와 확장 가져오기 버튼" width="740" height="85" loading="lazy"></td></tr>
+          <tr><td>2</td><td>"Microsoft Edge에 증빙한방을(를) 추가하시겠습니까?" 창에서 [확장 추가]를 누릅니다.</td><td><img src="edge-2-add.png" alt="확장 추가 확인 창" width="483" height="306" loading="lazy"></td></tr>
+          <tr><td>3</td><td>주소창 오른쪽의 퍼즐 모양 확장 아이콘을 누르고, 증빙한방 옆 고정(압정) 아이콘을 누릅니다.</td><td><img src="edge-3-pin.png" alt="확장 목록에서 증빙한방 옆 고정 아이콘" width="387" height="330" loading="lazy"></td></tr>
+          <tr><td>4</td><td>주소창 오른쪽에 증빙한방 아이콘이 보이면 끝입니다. 이제 사용 방법 2단계부터 같습니다.</td><td><img src="edge-4-toolbar.png" alt="주소창 오른쪽에 고정된 증빙한방 아이콘" width="438" height="40" loading="lazy"></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
   <section aria-labelledby="save">
     <h2 id="save">저장 위치와 파일 이름</h2>
     <ul>
@@ -129,14 +152,8 @@
       <dd>이미 저장한 PDF는 도우미의 "최근 저장 이력"에서 [PDF 열기]를 누르거나, <code>다운로드\증빙한방</code> 폴더에서 열어 다시 인쇄하면 됩니다. 쇼핑몰에서 증빙을 새로 받아야 한다면 G마켓·11번가 주문 화면의 도우미에서 "이전 주문 다시 받기"를 펼치고, 번호 종류(상품 옆에서 복사한 주문번호 또는 PDF의 결제 장바구니 번호)를 고른 뒤 번호를 넣고 [지정 주문 저장]을 누르세요. 옥션은 최신 주문 저장만 지원합니다.</dd>
       <dt>저장이 안 되거나 도우미가 보이지 않습니다.</dt>
       <dd>주문 페이지를 새로고침하고 다시 시도하세요. 쇼핑몰이 화면이나 문서 형식을 바꾸면 업데이트 전까지 일부 기능이 동작하지 않을 수 있습니다. 상태 문구의 대괄호 안 코드(예: <code>[DOWNLOAD_FAILED]</code>)를 함께 알려 주시면 확인이 빠릅니다.</dd>
-      <dt>Microsoft Edge에서 스토어를 열면 "확장 가져오기"가 나옵니다.</dt>
-      <dd>Edge는 Chrome 웹 스토어의 확장 프로그램도 설치할 수 있어서, 스토어 상단에 "증빙한방은 Microsoft Edge에서 작동합니다"라는 안내와 [확장 가져오기] 버튼을 보여 줍니다. Edge에서는 이렇게 설치합니다.</dd>
-      <dd><ol>
-        <li>스토어 상단의 [확장 가져오기]를 누릅니다.</li>
-        <li>"Microsoft Edge에 증빙한방을(를) 추가하시겠습니까?" 창에서 [확장 추가]를 누릅니다.</li>
-        <li>주소창 오른쪽의 퍼즐 모양 확장 아이콘을 누르고, 목록의 증빙한방 옆 고정(압정) 아이콘을 누릅니다. 고정해야 주소창 오른쪽에 증빙한방 아이콘이 항상 보입니다.</li>
-      </ol></dd>
-      <dd>Edge에서도 Chrome과 같이 사용할 수 있습니다.</dd>
+      <dt>Microsoft Edge에서도 쓸 수 있나요?</dt>
+      <dd>네. Chrome과 같이 사용할 수 있습니다. 설치 방법은 <a href="#edge">Microsoft Edge에서 설치하기</a>를 보세요.</dd>
     </dl>
   </section>
 
