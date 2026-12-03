@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="G마켓·11번가·옥션 주문의 거래명세서·구매영수증·카드전표를 모아 PDF 한 부로 내 PC에 저장하는 Chrome 확장 프로그램">
+  <title>증빙한방 사용 안내 · Evidence One-Shot</title>
+  <style>
+    :root {
+      color-scheme: light;
+      background: #f5f3ef;
+      color: #172a3a;
+      font: 16px/1.7 "Segoe UI", "Malgun Gothic", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 780px; margin-inline: auto; padding: 34px clamp(16px, 5vw, 36px); }
+    header { border-top: 4px solid #e85d32; padding: 18px 0 2px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand img { width: 64px; height: 64px; }
+    .brand p { margin: 0; color: #623018; font-weight: 700; }
+    h1, h2, h3 { line-height: 1.3; text-wrap: balance; }
+    h1 { margin: 4px 0 0; font-size: clamp(1.65rem, 5vw, 2.25rem); }
+    .lead { font-size: 1.1rem; margin: 14px 0 6px; }
+    .status { display: inline-block; margin: 8px 0; padding: 4px 10px; border-radius: 999px; background: #fff0d5; color: #603900; font-size: .9rem; font-weight: 700; }
+    h2 { margin: 0 0 12px; font-size: 1.4rem; }
+    h3 { margin: 20px 0 6px; font-size: 1.1rem; }
+    p, li { overflow-wrap: anywhere; }
+    p { margin: 8px 0; }
+    ol, ul { padding-inline-start: 22px; }
+    li { margin-block: 6px; }
+    section { margin-block: 20px; padding: clamp(16px, 4vw, 26px); border: 1px solid #ddd4c9; border-radius: 12px; background: #fff; }
+    figure { margin: 16px 0 4px; }
+    figure img { display: block; width: 100%; height: auto; border: 1px solid #ddd4c9; border-radius: 8px; }
+    figcaption { margin-top: 6px; color: #5b6670; font-size: .9rem; }
+    .order { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+    .order span { padding: 4px 10px; border: 1px solid #c9cede; border-radius: 6px; background: #f8faf9; font-weight: 700; }
+    .order b { color: #e85d32; }
+    dt { margin-top: 14px; font-weight: 700; }
+    dd { margin: 4px 0 0; }
+    code { font-family: Consolas, monospace; background: #f3efe9; padding: 1px 5px; border-radius: 4px; }
+    a { color: #145741; text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid #9c3b19; outline-offset: 3px; }
+    footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid #ddd4c9; color: #52606d; font-size: .92rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <img src="store-icon-128.png" alt="" width="64" height="64">
+      <div><p>JABI Studio · Chrome 확장 프로그램</p><h1>증빙한방</h1></div>
+    </div>
+    <p class="lead">G마켓·11번가·옥션 주문의 거래명세서·구매영수증·카드전표를 모아 PDF 한 부로 내 PC에 저장합니다.</p>
+    <p class="status">Chrome 웹 스토어 심사 준비 중</p>
+  </header>
+
+  <section aria-labelledby="who">
+    <h2 id="who">이런 분께 맞습니다</h2>
+    <ul>
+      <li>업무 구매 후 증빙 3종을 쇼핑몰마다 하나씩 찾아 출력하던 분</li>
+      <li>지출 증빙을 주문별 PDF 파일로 정리해 두고 싶은 분</li>
+    </ul>
+    <div class="order" aria-label="합치는 순서"><span>거래명세서</span><b aria-hidden="true">→</b><span>구매영수증</span><b aria-hidden="true">→</b><span>카드전표</span><b aria-hidden="true">→</b><span>PDF 한 부</span></div>
+  </section>
+
+  <section aria-labelledby="how">
+    <h2 id="how">사용 방법</h2>
+    <ol>
+      <li>Chrome 웹 스토어에서 증빙한방을 추가하고, 퍼즐 아이콘에서 툴바에 고정합니다.</li>
+      <li>아이콘을 눌러 처음 한 번 이용약관과 개인정보 안내에 동의합니다.</li>
+      <li>G마켓, 11번가, 옥션 중 하나를 고르면 로그인한 주문 화면 오른쪽에 도우미가 열립니다. 도우미가 보이지 않으면 주문 페이지를 새로고침하세요.</li>
+      <li><strong>[최신 주문 증빙 저장]</strong>을 누릅니다. 영수증 창이 잠깐 열렸다 닫히고, 합친 PDF가 저장된 뒤 새 탭에서 열립니다.</li>
+      <li>빠진 문서가 있으면 결과에 "포함되지 않은 문서"로 표시합니다. 제출 전에 문서 종류, 금액, 주문번호를 확인하세요.</li>
+    </ol>
+    <figure>
+      <img src="screenshot-gmarket-panel.png" alt="G마켓 나의 주문 화면 오른쪽에 증빙한방 도우미가 열려 있고 최신 주문 증빙 저장 버튼이 보이는 화면" width="1280" height="800" loading="lazy">
+      <figcaption>G마켓 주문 화면 오른쪽에 열린 도우미 (계정 정보는 가상으로 바꾼 화면)</figcaption>
+    </figure>
+    <h3>이전 주문 다시 받기</h3>
+    <p>G마켓·11번가는 도우미의 "이전 주문 다시 받기"에 주문번호를 넣어 지난 주문의 증빙을 다시 저장할 수 있습니다. 옥션은 최신 주문 저장만 지원합니다.</p>
+  </section>
+
+  <section aria-labelledby="save">
+    <h2 id="save">저장 위치와 파일 이름</h2>
+    <ul>
+      <li>PDF는 Chrome 다운로드 폴더 안 <code>증빙한방</code> 폴더에 저장합니다. 저장 후 원하는 폴더로 옮겨도 됩니다.</li>
+      <li>도우미의 "저장 위치"에서 <strong>저장할 때마다 위치 선택</strong>을 켜면 Chrome 저장 창이 뜹니다.</li>
+      <li>파일 이름은 <code>주문일_명칭_쇼핑몰_주문번호_증빙.pdf</code> 형식입니다. 같은 주문을 다시 저장하면 <code>_v02</code>, <code>_v03</code>으로 이전 파일을 남깁니다.</li>
+      <li>"최근 저장 이력"에서 PDF나 폴더를 다시 열 수 있습니다. 파일을 옮겼다면 옮긴 폴더에서 직접 여세요.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="sample">
+    <h2 id="sample">로그인 없이 먼저 보기</h2>
+    <p>툴바 아이콘의 <strong>[샘플 데모]</strong>에서 쇼핑몰과 시나리오(정상 3종, 거래명세서 누락, 부분 취소)를 골라 합성 데이터로 만든 PDF를 미리 보고 저장해 볼 수 있습니다. 샘플은 <code>다운로드\증빙한방\샘플</code>에 저장되며, 모든 쪽에 "SAMPLE / NOT VALID EVIDENCE"가 찍혀 증빙으로 쓸 수 없습니다.</p>
+  </section>
+
+  <section aria-labelledby="privacy">
+    <h2 id="privacy">개인정보와 보안</h2>
+    <ul>
+      <li>주문 문서는 사용자가 로그인한 쇼핑몰 화면에서 읽습니다. 비밀번호와 로그인 쿠키는 읽거나 저장하지 않습니다.</li>
+      <li>주문·계정 정보와 PDF를 개발자 서버로 보내지 않습니다. 사용 통계도 수집하지 않습니다.</li>
+      <li>주문·결제·취소·환불을 바꾸지 않습니다. 로그인과 추가 인증은 사용자가 직접 합니다.</li>
+      <li>자세한 내용은 <a href="https://jabistudio.com/programs/purchase-evidence/privacy">개인정보처리방침</a>을 확인하세요.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">자주 묻는 질문</h2>
+    <dl>
+      <dt>별도 프로그램을 설치해야 하나요?</dt>
+      <dd>아니요. Chrome 확장 프로그램 하나만 있으면 됩니다.</dd>
+      <dt>"디버거" 권한은 왜 필요한가요?</dt>
+      <dd>쇼핑몰 영수증 화면을 글자가 살아 있는 PDF로 바꾸는 데 Chrome의 PDF 인쇄 기능(<code>Page.printToPDF</code>)을 씁니다. 저장 버튼을 누른 뒤 영수증 탭 하나에만 잠깐 연결하고 바로 해제합니다. Chrome 상단에 "디버깅 중" 알림이 잠시 보일 수 있습니다.</dd>
+      <dt>문서 하나가 빠졌다고 나옵니다.</dt>
+      <dd>쇼핑몰이 그 문서를 제공하지 않거나(옥션 거래명세서 등), 팝업이 막혔거나, 주문이 취소·변경된 경우입니다. 확보한 문서만 합쳐 저장하고 빠진 종류를 표시합니다.</dd>
+      <dt>저장이 안 되거나 도우미가 보이지 않습니다.</dt>
+      <dd>주문 페이지를 새로고침하고 다시 시도하세요. 쇼핑몰이 화면이나 문서 형식을 바꾸면 업데이트 전까지 일부 기능이 동작하지 않을 수 있습니다. 상태 문구의 대괄호 안 코드(예: <code>[DOWNLOAD_FAILED]</code>)를 함께 알려 주시면 확인이 빠릅니다.</dd>
+      <dt>Edge나 다른 브라우저에서도 되나요?</dt>
+      <dd>Chrome 웹 스토어 판은 Chrome 기준으로 확인했습니다.</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="notice">
+    <h2 id="notice">이용 안내</h2>
+    <ul>
+      <li>생성한 PDF의 회계·세무상 적합성은 사용자가 판단합니다.</li>
+      <li>G마켓, 11번가, 옥션과 제휴하지 않은 독립 도구입니다. 각 상표는 해당 회사의 소유입니다.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>문의 · <span>jabistudio.ai@gmail.com</span>. PDF, 주문 상세, 비밀번호, 쿠키는 보내지 마세요.</p>
+    <p><a href="https://jabistudio.com/programs/purchase-evidence/privacy">개인정보처리방침</a> · © 2026 JABI Studio</p>
+  </footer>
+</main>
+</body>
+</html>
