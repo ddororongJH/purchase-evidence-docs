@@ -35,13 +35,10 @@
     figure { margin: 16px 0 4px; }
     figure img { display: block; width: 100%; height: auto; border: 1px solid #ddd4c9; border-radius: 8px; }
     video { display: block; width: 100%; height: auto; border: 1px solid #ddd4c9; border-radius: 8px; background: #14263a; }
-    .table-wrap { overflow-x: auto; }
-    table.steps { width: 100%; min-width: 560px; border-collapse: collapse; }
-    .steps th, .steps td { padding: 10px; border-top: 1px solid #ddd4c9; text-align: left; vertical-align: top; }
-    .steps th { background: #f8faf9; font-size: .9rem; white-space: nowrap; }
-    .steps td:first-child { width: 3em; font-weight: 700; color: #176749; }
-    .steps td:last-child { width: 45%; }
-    .steps img { display: block; max-width: 100%; height: auto; border: 1px solid #ddd4c9; border-radius: 6px; }
+    .shots { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 22px; }
+    .shots img { display: block; width: auto; max-width: 100%; height: auto; border: 1px solid #ddd4c9; border-radius: 8px; }
+    .shots p { margin: 8px 0 0; }
+    .shots b { color: #176749; margin-right: 4px; }
     figcaption { margin-top: 6px; color: #5b6670; font-size: .9rem; }
     .order { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
     .order span { padding: 4px 10px; border: 1px solid #c9cede; border-radius: 6px; background: #f8faf9; font-weight: 700; }
@@ -105,17 +102,24 @@
   <section aria-labelledby="edge">
     <h2 id="edge">Microsoft Edge에서 설치하기</h2>
     <p>Edge에서도 Chrome 웹 스토어에서 바로 설치할 수 있습니다.</p>
-    <div class="table-wrap">
-      <table class="steps">
-        <thead><tr><th scope="col">단계</th><th scope="col">할 일</th><th scope="col">화면</th></tr></thead>
-        <tbody>
-          <tr><td>1</td><td>Edge에서 <a href="https://chromewebstore.google.com/detail/lnbjlfnadilakabhnepdjdpeihfnpoag">스토어 페이지</a>를 열고 상단 안내의 [확장 가져오기]를 누릅니다.</td><td><img src="edge-1-banner.png" alt="증빙한방은 Microsoft Edge에서 작동합니다 안내와 확장 가져오기 버튼" width="740" height="85" loading="lazy"></td></tr>
-          <tr><td>2</td><td>"Microsoft Edge에 증빙한방을(를) 추가하시겠습니까?" 창에서 [확장 추가]를 누릅니다.</td><td><img src="edge-2-add.png" alt="확장 추가 확인 창" width="483" height="306" loading="lazy"></td></tr>
-          <tr><td>3</td><td>주소창 오른쪽의 퍼즐 모양 확장 아이콘을 누르고, 증빙한방 옆 고정(압정) 아이콘을 누릅니다.</td><td><img src="edge-3-pin.png" alt="확장 목록에서 증빙한방 옆 고정 아이콘" width="387" height="330" loading="lazy"></td></tr>
-          <tr><td>4</td><td>주소창 오른쪽에 증빙한방 아이콘이 보이면 끝입니다. 이제 사용 방법 2단계부터 같습니다.</td><td><img src="edge-4-toolbar.png" alt="주소창 오른쪽에 고정된 증빙한방 아이콘" width="438" height="40" loading="lazy"></td></tr>
-        </tbody>
-      </table>
-    </div>
+    <ol class="shots">
+      <li>
+        <img src="edge-1-banner.png" alt="증빙한방은 Microsoft Edge에서 작동합니다 안내와 확장 가져오기 버튼" width="740" height="85">
+        <p><b>1단계</b> Edge에서 <a href="https://chromewebstore.google.com/detail/lnbjlfnadilakabhnepdjdpeihfnpoag">스토어 페이지</a>를 열고 상단 안내의 [확장 가져오기]를 누릅니다.</p>
+      </li>
+      <li>
+        <img src="edge-2-add.png" alt="확장 추가 확인 창" width="483" height="306">
+        <p><b>2단계</b> "Microsoft Edge에 증빙한방을(를) 추가하시겠습니까?" 창에서 [확장 추가]를 누릅니다.</p>
+      </li>
+      <li>
+        <img src="edge-3-pin.png" alt="확장 목록에서 증빙한방 옆 고정 아이콘" width="387" height="330">
+        <p><b>3단계</b> 주소창 오른쪽의 퍼즐 모양 확장 아이콘을 누르고, 증빙한방 옆 고정(압정) 아이콘을 누릅니다.</p>
+      </li>
+      <li>
+        <img src="edge-4-toolbar.png" alt="주소창 오른쪽에 고정된 증빙한방 아이콘" width="438" height="40">
+        <p><b>4단계</b> 주소창 오른쪽에 증빙한방 아이콘이 보이면 끝입니다. 이제 사용 방법 2단계부터 같습니다.</p>
+      </li>
+    </ol>
   </section>
 
   <section aria-labelledby="save">
