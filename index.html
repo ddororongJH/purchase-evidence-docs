@@ -56,6 +56,20 @@
     code { font-family: Consolas, monospace; background: #f3efe9; padding: 1px 5px; border-radius: 4px; }
     a { color: #145741; text-underline-offset: 3px; }
     a:focus-visible { outline: 2px solid #9c3b19; outline-offset: 3px; }
+    .thanks { position: relative; margin: 26px 0 6px; padding: 22px 18px 20px; text-align: center; border-radius: 18px;
+      background: linear-gradient(135deg, #2f7d32 0%, #1b5e20 55%, #14532d 100%); box-shadow: 0 10px 26px rgba(27,94,32,.28); overflow: hidden; }
+    .thanks::before { content: ""; position: absolute; inset: 7px; border: 2px dashed rgba(255,244,224,.7); border-radius: 13px; pointer-events: none; }
+    .thanks::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.18) 50%, transparent 65%);
+      transform: translateX(-100%); animation: thanks-shine 5s ease-in-out infinite; pointer-events: none; }
+    .thanks small { display: block; color: #ffe9c7; font-size: .78rem; font-weight: 700; letter-spacing: .32em; text-transform: uppercase; }
+    .thanks strong { display: inline-block; margin: 6px 0 2px; font: 800 clamp(1.7rem, 6vw, 2.4rem)/1.2 "Segoe UI", sans-serif; letter-spacing: .06em;
+      background: linear-gradient(90deg, #ffd166, #ff8c42, #ff4f81, #ffd166); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text;
+      color: transparent; animation: thanks-flow 6s linear infinite; filter: drop-shadow(0 2px 0 rgba(0,0,0,.25)); }
+    .thanks .stars { color: #ffd166; letter-spacing: .5em; font-size: .9rem; }
+    .thanks p { margin: 4px 0 0; color: #fff4e0; font-size: .9rem; }
+    @keyframes thanks-flow { to { background-position: 300% 0; } }
+    @keyframes thanks-shine { 60%, 100% { transform: translateX(100%); } }
+    @media (prefers-reduced-motion: reduce) { .thanks::after, .thanks strong { animation: none; } }
     footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid #ddd4c9; color: #52606d; font-size: .92rem; }
   </style>
 </head>
@@ -177,6 +191,12 @@
   <footer>
     <p>문의 · <span>jabistudio.ai@gmail.com</span>. PDF, 주문 상세, 비밀번호, 쿠키는 보내지 마세요.</p>
     <p><a href="https://jabistudio.com/programs/purchase-evidence/privacy">개인정보처리방침</a> · <a href="https://jabistudio.com">jabistudio.com</a> · © 2026 JABI Studio</p>
+    <div class="thanks" role="note" aria-label="Special thanks to CHAE03160">
+      <span class="stars" aria-hidden="true">✦ ✦ ✦</span>
+      <small>Special Thanks to</small>
+      <strong>CHAE03160</strong>
+      <p>증빙한방을 함께 만들어 주셔서 고맙습니다 🧵</p>
+    </div>
   </footer>
 </main>
 </body>
